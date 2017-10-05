@@ -8,7 +8,7 @@ To use it:
 
 (2) run this command:
 
-`php index.php autoemail run`
+`php index.php auto-email/autoemail run`
 
 # Logging
 
