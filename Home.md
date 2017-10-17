@@ -8,9 +8,9 @@
 --> note: make sure to add `^`
 
 3) `sudo apt-get install phpmyadmin`<br>
---> configuration: https://help.ubuntu.com/lts/serverguide/phpmyadmin.html
---> `sudo a2enconf phpmyadmin.conf`
---> `sudo /etc/init.d/apache2 restart`
+--> configuration: https://help.ubuntu.com/lts/serverguide/phpmyadmin.html<br>
+--> `sudo a2enconf phpmyadmin.conf`<br>
+--> `sudo /etc/init.d/apache2 restart`<br>
 
 4) `sudo apt-get install git`<br>
 
@@ -41,7 +41,7 @@
 14) `sudo gedit /var/www/html/usbong_store/application/config/database.php`<br>
 -->  in `'database' ==> '',` replace `''` with your correct MySQL password.
 
-15) Using a web browser, enter the following URL.<br>
+15) Using a web browser, enter the following URL:<br>
 http://localhost/phpmyadmin
 
 16) Create a new database with the name: `usbong_store`
