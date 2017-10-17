@@ -42,7 +42,7 @@ http://localhost/phpmyadmin
 16) Using phpmyadmin, import the newest UsbongStore SQL DB: `usbong_storeYYYYMMDD.sql`<br>
 https://github.com/usbong/UsbongStoreApp/tree/master/db
 
-17) Using a web browser, enter the following URL.<br>
+17) Using a web browser, enter the following URL:<br>
 http://localhost/usbong_store<br>
 <br>
 Congratulations! You should now be able to use the Usbong Store in your local environment.
