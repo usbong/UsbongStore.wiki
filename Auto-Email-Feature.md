@@ -63,6 +63,8 @@ Server Configuration
 
     (c) mailpath: where is sendmail installed in server?
 
+    (d) sender_alias: what name would you like for the sender email?
+
 # Email Configuration
 
 (1) If you are using gmail to send out emails, you need to adjust security settings to allow Code Igniter to interface with your SMTP server.
