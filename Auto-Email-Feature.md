@@ -11,8 +11,11 @@ To use it:
 `php index.php auto-email/autoemail run`
 
 Alternatively, add this in your server's crontab:
+
 `# Replace [PATH] with the absolute location of UsbongStore/usbong_store/index.php`
+
 `# This kicks the auto email script every fifteen minutes`
+
 `00,15,30,45 * * * * php /[PATH]/UsbongStore/usbong_store/index.php auto-email/autoemail run`
 
 # Logging
