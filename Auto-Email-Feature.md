@@ -50,6 +50,12 @@ Alternatively, add this in your server's crontab:
 
 `INFO - 2017-10-04 15:17:36 --> AutoEmail: QUEUE SET to DONE.`
 
+(3) Please ensure that two kinds of users have write access to the log directory: UsbongStore/usbong_store/application/logs/.
+
+   (a) Command Line User: for people who are kicking the script using command line
+
+   (b) Apache User: for people who are kicking the script using web interface
+
 Server Configuration
 
 (1) Code Igniter by default uses unix sendmail for its email library.
