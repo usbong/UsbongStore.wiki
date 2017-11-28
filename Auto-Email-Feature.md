@@ -56,6 +56,8 @@ Alternatively, add this in your server's crontab:
 
    (b) Apache User: for people who are kicking the script using web interface
 
+   (c) Depending on how your server is set up, the Command Line User may be different from the Apache User. In which case, a file created by Command Line User may NOT be updated by Apache User. In such a case, the script will run successfully but no logging will be done.
+
 Server Configuration
 
 (1) Code Igniter by default uses unix sendmail for its email library.
