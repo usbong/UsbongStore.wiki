@@ -95,7 +95,13 @@ Server Configuration
 
 `$config['encryption_key'] = hex2bin('X...Y');`
 
-(2) Set auto-email routes in application/config/routes.php.
+(2) Specify your timezone in application/config/config.php.
+
+`// specify PHP timezone`
+
+`date_default_timezone_set('Asia/Hong_Kong');`
+
+(3) Set auto-email routes in application/config/routes.php.
 
 `// routing rules are needed cause auto-email controllers are located in controllers/auto-email instead of controllers/`
 
