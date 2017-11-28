@@ -85,6 +85,40 @@ Server Configuration
 
 (2) For more information, please see [Allowing Less Secure Apps to Access Your Account > Change Account Access for Less Secure Apps > Option 2](https://support.google.com/accounts/answer/6010255).
 
+# Code Igniter Configuration
+
+(1) Set encryption_key field in application/config/config.php. This is used to encrypt url data when someone tries to unsubscribe.
+
+`// https://codeigniter.com/user_guide/libraries/encryption.html`
+
+`// this is used for auto-email/unsubscribe`
+
+`$config['encryption_key'] = hex2bin('X...Y');`
+
+(2) Set auto-email routes in application/config/routes.php.
+
+`// routing rules are needed cause auto-email controllers are located in controllers/auto-email instead of controllers/`
+
+`$route['auto-email']                               = 'auto-email/administer/index';`
+
+`$route['auto-email/administer/(:num)']             = 'auto-email/administer/index/$1';`
+
+`$route['auto-email/queue/(:num)/(:num)']           = 'auto-email/administer/queue/$1/$2';`
+
+`$route['auto-email/create/template/(:num)']        = 'auto-email/administer/create/template/$1';`
+
+`$route['auto-email/create/data']                   = 'auto-email/administer/create/data';`
+
+`$route['auto-email/create/products/(:num)/(:any)'] = 'auto-email/administer/create/products/$1/$2';`
+
+`$route['auto-email/create/products/(:num)']        = 'auto-email/administer/create/products/$1';`
+
+`$route['auto-email/create/save']                   = 'auto-email/administer/create/save';`
+
+`$route['auto-email/preview/(:num)']                = 'auto-email/administer/preview/$1';`
+
+`$route['auto-email/unsubscribe/(:any)']            = 'auto-email/administer/unsubscribe/$1';`
+
 # Safety Features
 
 (1) Memory Overuse Protection
