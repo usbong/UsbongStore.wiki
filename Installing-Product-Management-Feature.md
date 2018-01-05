@@ -30,7 +30,7 @@ If the admin does them successfully, the admin can then do them on live server.
 
 (1) Import sql below. This adds two columns in product table: show and external_url.
 
-    https://github.com/usbong/UsbongStore/blob/master/auto-email/product_table_add_external_url_and_show_v01.sql
+[https://github.com/usbong/UsbongStore/blob/master/auto-email/product_table_add_external_url_and_show_v01.sql](https://github.com/usbong/UsbongStore/blob/master/auto-email/product_table_add_external_url_and_show_v01.sql)
 
 (2) After importing:
 
