@@ -44,7 +44,7 @@ If the admin does them successfully, the admin can then do them on live server.
 
 (1) Use the commit below to know which files were modified:
 
-    https://github.com/zent-lim/UsbongStore/commit/73e54fec50348705c6bb7b6a7d44410cc7d8b268
+https://github.com/usbong/UsbongStore/commit/73e54fec50348705c6bb7b6a7d44410cc7d8b268
 
 (2) Reflect affected files in server (preferably using git, if not possible, then manually).
 
