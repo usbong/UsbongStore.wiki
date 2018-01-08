@@ -30,7 +30,7 @@ If the admin does them successfully, the admin can then do them on live server.
 
 (1) Import sql below.
 
-https://github.com/zent-lim/UsbongStore/blob/master/auto-email/usbong_store_auto_email_v07_to_v08.sql
+https://github.com/usbong/UsbongStore/blob/master/auto-email/usbong_store_auto_email_v07_to_v08.sql
 
 (2) This adds data_01_type to data_05_type columns in auto_email_template table.
 
