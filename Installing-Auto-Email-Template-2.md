@@ -54,7 +54,7 @@ UsbongStore/usbong_store/assets/images/auto-email/uploads
 
 (1) Use the commit below to know which files were modified:
 
-https://github.com/zent-lim/UsbongStore/commit/4261348266d9204324001eca4b5ff067ed0e71e2
+https://github.com/usbong/UsbongStore/pull/45/files
 
 (2) Reflect affected files in server (preferably using git, if not possible, then manually).
 
