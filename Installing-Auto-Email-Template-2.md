@@ -50,6 +50,10 @@ https://github.com/usbong/UsbongStore/blob/master/auto-email/usbong_store_auto_e
 
 UsbongStore/usbong_store/assets/images/auto-email/uploads
 
+This is the command: `sudo chown username: directory`
+
+Usually, the apache web user's username is: `www-data`
+
 # Step 4: Update Code
 
 (1) Use the commit below to know which files were modified:
