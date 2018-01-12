@@ -2,7 +2,7 @@
 
 The update is a major auto-email admin update.
 
-(1) It gives the user access to a new template - email_frame_single_template.php.
+(1) It gives the user access to a new template - **email_frame_single_template.php**.
 
 (2) It modifies control logic to allow image uploads using auto-email admin.
 
@@ -64,7 +64,7 @@ https://store.usbong.ph/index.php/auto-email/create/template/1
 
 (4) Check that you can now choose two templates.
 
-(5) Check that you can create a new email using the new template.
+(5) Check that you can create a new email using the new template, i.e. **email_frame_single_template**.
 
 (6) Check that you can edit an email tied to the new template.
 
