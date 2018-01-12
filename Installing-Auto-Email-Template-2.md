@@ -32,15 +32,15 @@ If the admin does them successfully, the admin can then do them on live server.
 
 https://github.com/usbong/UsbongStore/blob/master/auto-email/usbong_store_auto_email_v07_to_v08.sql
 
-(2) This adds data_01_type to data_05_type columns in auto_email_template table.
+(2) This adds `data_01_type to data_05_type` columns in `auto_email_template` table.
 
-(3) This adds row 2 in auto_email_template table.
+(3) This adds row 2 in `auto_email_template` table.
 
 (4) After importing:
 
-    (a) check that auto_email_template two new columns: data_01_type to data_05_type. The first template should have values set to "text" on the new columns.
+(a) check that auto_email_template two new columns: `data_01_type` to `data_05_type`. The first template should have values set to "text" on the new columns.
 
-    (b) check that the new template, row 2 (email_frame_single_template) is now in auto_email_template table.
+(b) check that the new template, row 2 (`email_frame_single_template`) is now in `auto_email_template table`.
 
 (5) If check items pass, proceed to next step.
 
