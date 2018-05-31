@@ -14,7 +14,7 @@ To use it:
 
 Note: This will immediately send an existing email if it's set "Kick Time" or the time when Auto-email should automatically send the email has already passed. 
 
-(b) If you want to enable Auto-email to automatically send emails based on the set schedule without the person having to click the "Send Email" button on the Auto-email admin page or do (a), run this command:
+(b) If you want to enable Auto-email to automatically send emails based on the set schedule without the person having to click the "Send Email" button on the Auto-email admin page, run this command:
 
         (i) `crontab -e`
 
