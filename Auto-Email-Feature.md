@@ -18,7 +18,7 @@ Note: This will immediately send an existing email if it's set "Kick Time" or th
 
         (i) `crontab -e`
 
-        (i) Add this in your server's crontab:
+        (ii) Add this in your server's crontab:
 
         `# Replace [PATH] with the absolute location of UsbongStore/usbong_store/index.php`
 
