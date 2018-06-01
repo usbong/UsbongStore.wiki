@@ -1,4 +1,4 @@
-As of 10/4/17, UsbongStore has a command to auto email it's users.
+As of Oct. 4, 2017, UsbongStore has a command to auto email its users.
 
 To use it:
 
@@ -12,7 +12,7 @@ To use it:
 
     `php index.php auto-email/autoemail run`
 
-Note: This will immediately send an existing email if it's set "Kick Time" or the time when Auto-email should automatically send the email has already passed. 
+Note: This will immediately send an existing email if its set "Kick Time" or the time when Auto-email should automatically send the email has already passed. 
 
 (b) If you want to enable Auto-email to automatically send emails based on the set schedule without the person having to click the "Send Email" button on the Auto-email admin page, run this command:
 
