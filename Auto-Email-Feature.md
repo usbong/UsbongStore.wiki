@@ -10,21 +10,21 @@ To use it:
 
 (a) If you want the command that functions in the same way as the "Send Email" button on the Auto-email admin page, run this command:
 
-    `php index.php auto-email/autoemail run`
+`php index.php auto-email/autoemail run`
 
 Note: This will immediately send an existing email if its set "Kick Time" or the time when Auto-email should automatically send the email has already passed. 
 
 (b) If you want to enable Auto-email to automatically send emails based on the set schedule without the person having to click the "Send Email" button on the Auto-email admin page, run this command:
 
-        (i) `crontab -e`
+(i) `crontab -e`
 
-        (ii) Add this in your server's crontab:
+(ii) Add this in your server's crontab:
 
-        `# Replace [PATH] with the absolute location of UsbongStore/usbong_store/index.php`
+`# Replace [PATH] with the absolute location of UsbongStore/usbong_store/index.php`
 
-        `# This executes the auto email script every fifteen minutes`
+`# This executes the auto email script every fifteen minutes`
 
-        `00,15,30,45 * * * * php /[PATH]/UsbongStore/usbong_store/index.php auto-email/autoemail run`
+`00,15,30,45 * * * * php /[PATH]/UsbongStore/usbong_store/index.php auto-email/autoemail run`
 
 Note: If you set the "Kick Time" or the time when Auto-email should automatically send the email at 10:01:00 (hours:minutes:seconds), the server will execute the auto email script to send it at 10:15:00.
 
